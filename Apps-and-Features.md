@@ -1,4 +1,4 @@
-# Apps and Feature
+# Apps and Features
 
 ## Built in
 1. Settings 
